@@ -1,0 +1,16 @@
+.movie-list-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.movie-list-section h1 {
+  font-size: 32px;
+  font-weight: bold;
+  text-align: center;
+  margin: 0 0 20px 0;
+  color: #000000;
+}
+

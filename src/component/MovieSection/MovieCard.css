@@ -1,0 +1,55 @@
+.movie-card {
+  display: flex;
+  gap: 20px;
+  padding: 16px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 600px;
+}
+
+.movie-card-image {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.movie-card-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.movie-card-info-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  color: #181818;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.movie-card-title {
+  color: #181818;
+}
+
+.movie-card-genres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.movie-card-genre-tag {
+  background-color: #EAAC99;
+  color: #181818;
+  padding: 4px 12px;
+  border-radius: 16px;
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
