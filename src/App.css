@@ -1,0 +1,18 @@
+.movie-list-section {
+    display: flex;
+    flex-direction: column;
+    gap: 70px;
+}
+
+.App {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 50px;
+    padding-top: 50px;
+}
+
+.box-title {
+    text-align: center ;
+    font-size: 40px;
+}
